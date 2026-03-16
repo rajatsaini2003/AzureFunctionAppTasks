@@ -60,7 +60,7 @@ public class Task3
         }
     }
 
-    public BlobServiceClient BlobStorageService(string storageAccountName)
+    public static BlobServiceClient BlobStorageService(string storageAccountName)
     {
         // The URI for the storage account
         string blobStorageUri = $"https://{storageAccountName}.blob.core.windows.net";
