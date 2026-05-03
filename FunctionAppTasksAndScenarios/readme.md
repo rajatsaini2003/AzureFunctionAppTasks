@@ -1,11 +1,63 @@
-# TimerTrigger - C<span>#</span>
+# FunctionAppTasksAndScenarios
 
-The `TimerTrigger` makes it incredibly easy to have your functions executed on a schedule. This sample demonstrates a simple use case of calling your function every 5 minutes.
+An Azure Function App demonstrating various C# features and scenarios including HTTP triggers, timer triggers, and calculator functions.
 
-## How it works
+## Project Structure
 
-For a `TimerTrigger` to work, you provide a schedule in the form of a [cron expression](https://en.wikipedia.org/wiki/Cron#CRON_expression)(See the link for full details). A cron expression is a string with 6 separate expressions which represent a given schedule via patterns. The pattern we use to represent every 5 minutes is `0 */5 * * * *`. This, in plain text, means: "When seconds is equal to 0, minutes is divisible by 5, for any hour, day of the month, month, day of the week, or year".
+- **CalculatorFunction.cs** - Calculator function implementation
+- **Task2.cs** through **Task7.cs** - Individual task implementations
+- **User.cs** - User model/entity
+- **AzureSettings.cs** - Azure configuration settings
+- **Program.cs** - Application entry point and dependency injection setup
+- **host.json** - Function app configuration
+- **FunctionAppTasksAndScenarios.csproj** - Project file (.NET 10.0)
 
-## Learn more
+## Prerequisites
 
-<TODO> Documentation
+- .NET 10.0 SDK
+- Azure Functions Core Tools
+- Visual Studio Code or Visual Studio
+
+## Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/rajatsaini2003/AzureFunctionAppTasks.git
+   ```
+
+2. Navigate to the project directory:
+   ```bash
+   cd FunctionAppTasksAndScenarios
+   ```
+
+3. Restore dependencies:
+   ```bash
+   dotnet restore
+   ```
+
+4. Build the project:
+   ```bash
+   dotnet build
+   ```
+
+5. Run locally:
+   ```bash
+   func start
+   ```
+
+## Features
+
+- Multiple Azure Function implementations
+- Calculator functionality
+- Task-based scenarios
+- Azure integration with storage dependencies
+
+## Configuration
+
+Configuration settings are managed through:
+- `AzureSettings.cs` - Azure-specific settings
+- `host.json` - Function app configuration
+- Service dependencies in `Properties/` folder
+
+
+
